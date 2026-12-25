@@ -1,11 +1,5 @@
 # MintPOS
 
-[[https://img.shields.io/badge/Flutter-Mobile%20App-02569B?logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-Mobile%20App-02569B?logo=flutter&logoColor=white)]
-[[https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white](https://img.shields.io/badge/Platform-Android-3DDC84?logo=android&logoColor=white)]
-[[https://img.shields.io/badge/Local%20DB-SQLCipher-0F766E](https://img.shields.io/badge/Local%20DB-SQLCipher-0F766E)]
-[[https://img.shields.io/badge/Cloud-Cloudflare%20D1-F38020?logo=cloudflare&logoColor=white](https://img.shields.io/badge/Cloud-Cloudflare%20D1-F38020?logo=cloudflare&logoColor=white)]
-[[https://img.shields.io/badge/License-All%20Rights%20Reserved-red](https://img.shields.io/badge/License-All%20Rights%20Reserved-red)]
-
 **MintPOS** is an offline-first Flutter point-of-sale and shop management application built for fast, reliable retail billing with **SQLCipher-protected** local data storage.
 
 ## Key Features
