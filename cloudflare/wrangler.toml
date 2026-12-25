@@ -1,0 +1,9 @@
+name = "shop-pos-cloud-api"
+main = "src/index.js"
+compatibility_date = "2026-12-20"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "posapp"
+database_id = "a8014529-0377-4f18-823e-005f9a597a56"
+migrations_dir = "migrations"
